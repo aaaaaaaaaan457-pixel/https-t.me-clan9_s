@@ -18,5 +18,6 @@
   "Faqat o'zgargan joyni so'rang (butun faylni qayta yozdirmang)",
   "Kodni tushunib oling",
   "Har ishlagan bosqichdan keyin git commit qilish",
-  "Test yozdirish (pytest)"
+  "Test yozdirish (pytest)",
+  "Saqlanmagan o'zgarishlarni bekor qilish (git restore)"
 ]
