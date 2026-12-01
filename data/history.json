@@ -19,5 +19,6 @@
   "Kodni tushunib oling",
   "Har ishlagan bosqichdan keyin git commit qilish",
   "Test yozdirish (pytest)",
-  "Saqlanmagan o'zgarishlarni bekor qilish (git restore)"
+  "Saqlanmagan o'zgarishlarni bekor qilish (git restore)",
+  "Cheklovlarni ayting"
 ]
