@@ -20,5 +20,6 @@
   "Har ishlagan bosqichdan keyin git commit qilish",
   "Test yozdirish (pytest)",
   "Saqlanmagan o'zgarishlarni bekor qilish (git restore)",
-  "Cheklovlarni ayting"
+  "Cheklovlarni ayting",
+  "Xatoni topish va tahlil qilish"
 ]
