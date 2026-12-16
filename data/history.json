@@ -33,5 +33,6 @@
   "Cheklovlarni belgilash (tashqi kutubxonasiz kod yozish)",
   "Ikki xil yechim so'rang va taqqoslang",
   "CLAUDE.md va Projects ko'rsatmalari",
-  "Kodni tushunib oling: Har bir qatorga izoh so'rash"
+  "Kodni tushunib oling: Har bir qatorga izoh so'rash",
+  "API kalitlarni kodga yozmang (.env fayli)"
 ]
