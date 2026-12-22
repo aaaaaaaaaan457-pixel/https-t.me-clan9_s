@@ -40,5 +40,6 @@
   "Xatoni to'liq nusxalab bering",
   "Katta vazifani kichik bosqichlarga bo'lish",
   "Kodni tekshirtirish (Code Review)",
-  "Javob formatini aniq belgilash"
+  "Javob formatini aniq belgilash",
+  "Har bir ishlagan bosqichdan keyin Git commit qilish va o'zgarishlarni restore qilish"
 ]
