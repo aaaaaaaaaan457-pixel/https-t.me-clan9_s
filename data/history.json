@@ -41,5 +41,6 @@
   "Katta vazifani kichik bosqichlarga bo'lish",
   "Kodni tekshirtirish (Code Review)",
   "Javob formatini aniq belgilash",
-  "Har bir ishlagan bosqichdan keyin Git commit qilish va o'zgarishlarni restore qilish"
+  "Har bir ishlagan bosqichdan keyin Git commit qilish va o'zgarishlarni restore qilish",
+  "Claude'ga rol berish"
 ]
